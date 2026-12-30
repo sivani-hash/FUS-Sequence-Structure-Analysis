@@ -1,0 +1,37 @@
+{
+  "blast_engine": "NCBI BLAST+ 2.17.0+ (blastp, -comp_based_stats 0 -seg no)",
+  "background_db": "UniProtKB Metazoa reference proteomes carrying Pfam PF00641",
+  "raw_hits_evaluated": 1500,
+  "retained_deduplicated_homologs": 221,
+  "filters": {
+    "max_evalue": 1e-50,
+    "min_query_coverage_pct": 85.0,
+    "min_percent_identity": 60.0,
+    "length_range_aa": [
+      420,
+      620
+    ],
+    "allow_ambiguous_X": false,
+    "deduplication": "1 highest-bitscore sequence per species"
+  },
+  "dropped_counts": {
+    "duplicate_species_isoform": 200,
+    "failed_length_range": 9,
+    "failed_ambiguous_X": 8,
+    "failed_query_coverage": 60,
+    "failed_percent_identity": 1002
+  },
+  "clade_breakdown": {
+    "Mammalia": 138,
+    "Actinopterygii": 40,
+    "Reptilia": 26,
+    "Amphibia": 10,
+    "Aves": 5,
+    "Sarcopterygii": 1,
+    "Chondrichthyes": 1
+  },
+  "identity_range_pct": [
+    60.0,
+    100.0
+  ]
+}

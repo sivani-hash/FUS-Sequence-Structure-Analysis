@@ -1,0 +1,240 @@
+{
+  "6GBM_rrm_rna": {
+    "contact_cutoff_A": 4.5,
+    "contact_residue_count": 29,
+    "contact_mean_entropy_bits": 0.072,
+    "noncontact_residue_count": 73,
+    "noncontact_mean_entropy_bits": 0.2016
+  },
+  "4FDD_pynls_kapbeta2": {
+    "total_pynls_residues_resolved": 20,
+    "als6_positions_resolved": 9,
+    "als6_positions_contacting_kapbeta2": 9,
+    "als6_mean_min_dist_A": 3.25,
+    "als6_mean_entropy_bits": 0.1861,
+    "solvent_exposed_non_als_residues": [
+      {
+        "pos": 516,
+        "res": "GLU",
+        "min_dist_A": 6.1,
+        "in_contact_4_5A": false,
+        "entropy": 1.08,
+        "match_pct": 67.3,
+        "als6": false,
+        "variants": ""
+      },
+      {
+        "pos": 520,
+        "res": "ASP",
+        "min_dist_A": 6.88,
+        "in_contact_4_5A": false,
+        "entropy": 0.4677,
+        "match_pct": 92.31,
+        "als6": false,
+        "variants": ""
+      }
+    ],
+    "per_residue": [
+      {
+        "pos": 507,
+        "res": "GLY",
+        "min_dist_A": 3.27,
+        "in_contact_4_5A": true,
+        "entropy": 0.1688,
+        "match_pct": 98.17,
+        "als6": true,
+        "variants": "G507D"
+      },
+      {
+        "pos": 508,
+        "res": "PRO",
+        "min_dist_A": 3.25,
+        "in_contact_4_5A": true,
+        "entropy": 0.2365,
+        "match_pct": 96.79,
+        "als6": false,
+        "variants": ""
+      },
+      {
+        "pos": 509,
+        "res": "GLY",
+        "min_dist_A": 2.73,
+        "in_contact_4_5A": true,
+        "entropy": 0.0844,
+        "match_pct": 99.08,
+        "als6": false,
+        "variants": ""
+      },
+      {
+        "pos": 510,
+        "res": "LYS",
+        "min_dist_A": 2.68,
+        "in_contact_4_5A": true,
+        "entropy": 0.1174,
+        "match_pct": 98.62,
+        "als6": false,
+        "variants": ""
+      },
+      {
+        "pos": 511,
+        "res": "MET",
+        "min_dist_A": 2.88,
+        "in_contact_4_5A": true,
+        "entropy": 0.1688,
+        "match_pct": 98.17,
+        "als6": false,
+        "variants": ""
+      },
+      {
+        "pos": 512,
+        "res": "ASP",
+        "min_dist_A": 4.01,
+        "in_contact_4_5A": true,
+        "entropy": 0.232,
+        "match_pct": 97.24,
+        "als6": false,
+        "variants": ""
+      },
+      {
+        "pos": 513,
+        "res": "SER",
+        "min_dist_A": 3.62,
+        "in_contact_4_5A": true,
+        "entropy": 0.9576,
+        "match_pct": 83.94,
+        "als6": false,
+        "variants": ""
+      },
+      {
+        "pos": 514,
+        "res": "ARG",
+        "min_dist_A": 2.84,
+        "in_contact_4_5A": true,
+        "entropy": 0.0848,
+        "match_pct": 99.08,
+        "als6": true,
+        "variants": "R514G;R514S"
+      },
+      {
+        "pos": 515,
+        "res": "GLY",
+        "min_dist_A": 4.43,
+        "in_contact_4_5A": true,
+        "entropy": 0.3085,
+        "match_pct": 96.21,
+        "als6": true,
+        "variants": "G515C"
+      },
+      {
+        "pos": 516,
+        "res": "GLU",
+        "min_dist_A": 6.1,
+        "in_contact_4_5A": false,
+        "entropy": 1.08,
+        "match_pct": 67.3,
+        "als6": false,
+        "variants": ""
+      },
+      {
+        "pos": 517,
+        "res": "HIS",
+        "min_dist_A": 2.72,
+        "in_contact_4_5A": true,
+        "entropy": 0.5687,
+        "match_pct": 91.9,
+        "als6": false,
+        "variants": "H517Q"
+      },
+      {
+        "pos": 518,
+        "res": "ARG",
+        "min_dist_A": 2.65,
+        "in_contact_4_5A": true,
+        "entropy": 0.1515,
+        "match_pct": 98.1,
+        "als6": true,
+        "variants": "R518K"
+      },
+      {
+        "pos": 519,
+        "res": "GLN",
+        "min_dist_A": 3.21,
+        "in_contact_4_5A": true,
+        "entropy": 0.511,
+        "match_pct": 91.83,
+        "als6": false,
+        "variants": ""
+      },
+      {
+        "pos": 520,
+        "res": "ASP",
+        "min_dist_A": 6.88,
+        "in_contact_4_5A": false,
+        "entropy": 0.4677,
+        "match_pct": 92.31,
+        "als6": false,
+        "variants": ""
+      },
+      {
+        "pos": 521,
+        "res": "ARG",
+        "min_dist_A": 2.81,
+        "in_contact_4_5A": true,
+        "entropy": 0.2203,
+        "match_pct": 97.58,
+        "als6": true,
+        "variants": "R521C;R521G;R521H"
+      },
+      {
+        "pos": 522,
+        "res": "ARG",
+        "min_dist_A": 2.94,
+        "in_contact_4_5A": true,
+        "entropy": 0.1226,
+        "match_pct": 98.55,
+        "als6": true,
+        "variants": "R522G"
+      },
+      {
+        "pos": 523,
+        "res": "GLU",
+        "min_dist_A": 2.91,
+        "in_contact_4_5A": true,
+        "entropy": 1.0527,
+        "match_pct": 79.05,
+        "als6": false,
+        "variants": ""
+      },
+      {
+        "pos": 524,
+        "res": "ARG",
+        "min_dist_A": 4.42,
+        "in_contact_4_5A": true,
+        "entropy": 0.3044,
+        "match_pct": 96.67,
+        "als6": true,
+        "variants": "R524S;R524T"
+      },
+      {
+        "pos": 525,
+        "res": "PRO",
+        "min_dist_A": 3.41,
+        "in_contact_4_5A": true,
+        "entropy": 0.0436,
+        "match_pct": 99.52,
+        "als6": true,
+        "variants": "P525L"
+      },
+      {
+        "pos": 526,
+        "res": "TYR",
+        "min_dist_A": 2.47,
+        "in_contact_4_5A": true,
+        "entropy": 0.2708,
+        "match_pct": 97.01,
+        "als6": true,
+        "variants": "Y526YY"
+      }
+    ]
+  }
+}

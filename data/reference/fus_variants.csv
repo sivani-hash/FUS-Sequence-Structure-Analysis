@@ -1,0 +1,24 @@
+position,end,ref_aa,alt_aa,mutation,region,phenotype,description
+191,191,G,S,G191S,RGG1 / Gly-rich (Disordered),ALS6,in ALS6; dbSNP:rs148758737
+216,216,R,C,R216C,RGG1 / Gly-rich (Disordered),ALS6,in ALS6 and ETM4; dbSNP:rs267606832
+225,225,G,V,G225V,RGG1 / Gly-rich (Disordered),ALS6,in ALS6; dbSNP:rs1567472455
+230,230,G,C,G230C,RGG1 / Gly-rich (Disordered),ALS6,in ALS6; dbSNP:rs748374535
+234,234,R,C,R234C,RGG1 / Gly-rich (Disordered),ALS6,in ALS6; dbSNP:rs777819849
+244,244,R,C,R244C,RGG1 / Gly-rich (Disordered),ALS6,in ALS6; dbSNP:rs1165095258
+254,254,M,V,M254V,RGG1 / Gly-rich (Disordered),FTLD,found in a patient with frontotemporal lobar degeneration; dbSNP:rs752076094
+312,312,K,Q,K312Q,RRM (Folded),Somatic cancer,in a breast cancer sample; somatic mutation
+431,431,P,L,P431L,RanBP2-type ZnF (Folded),ETM4,in ETM4; dbSNP:rs186547381
+507,507,G,D,G507D,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; dbSNP:rs267606831
+514,514,R,G,R514G,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; dbSNP:rs1555509609
+514,514,R,S,R514S,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; dbSNP:rs1555509681
+515,515,G,C,G515C,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; dbSNP:rs369757630
+517,517,H,Q,H517Q,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",Other / benign / VUS,does not affect protein nuclear localization; dbSNP:rs121909667
+518,518,R,K,R518K,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; dbSNP:rs121909669
+521,521,R,C,R521C,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; results in aberrant trafficking and cytoplasmic retention of the protein; dbSNP:rs121909668
+521,521,R,G,R521G,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; results in aberrant trafficking and cytoplasmic retention of the protein; dbSNP:rs121909668
+521,521,R,H,R521H,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; results in aberrant trafficking and cytoplasmic retention of the protein; dbSNP:rs121909671
+522,522,R,G,R522G,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; dbSNP:rs1555509693
+524,524,R,S,R524S,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; dbSNP:rs886041389
+524,524,R,T,R524T,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; dbSNP:rs544088874
+525,525,P,L,P525L,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; dbSNP:rs886041390
+526,526,Y,YY,Y526YY,"C-term PY-NLS (Disordered in apo, folds on Kap-beta2)",ALS6,in ALS6; uncertain significance

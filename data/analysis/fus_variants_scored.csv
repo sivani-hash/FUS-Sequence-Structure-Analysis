@@ -1,0 +1,24 @@
+position,mutation,phenotype,region,is_folded,shannon_entropy_bits,conservation_score,human_match_pct,gap_pct,description
+191,G191S,ALS6,RGG1 (Disordered),False,0.0,1.0,100.0,73.3,in ALS6; dbSNP:rs148758737
+216,R216C,ALS6,RGG1 (Disordered),False,0.0421,0.9903,99.54,0.9,in ALS6 and ETM4; dbSNP:rs267606832
+225,G225V,ALS6,RGG1 (Disordered),False,0.0,1.0,100.0,30.32,in ALS6; dbSNP:rs1567472455
+230,G230C,ALS6,RGG1 (Disordered),False,0.0758,0.9825,99.07,2.26,in ALS6; dbSNP:rs748374535
+234,R234C,ALS6,RGG1 (Disordered),False,0.8011,0.8146,77.52,1.36,in ALS6; dbSNP:rs777819849
+244,R244C,ALS6,RGG1 (Disordered),False,0.0429,0.9901,99.53,3.17,in ALS6; dbSNP:rs1165095258
+254,M254V,FTLD,RGG1 (Disordered),False,0.2086,0.9517,97.22,2.26,found in a patient with frontotemporal lobar degeneration; dbSNP:rs752076094
+312,K312Q,Somatic cancer,RRM (Folded),True,0.0419,0.9903,99.55,0.45,in a breast cancer sample; somatic mutation
+431,P431L,ETM4,RanBP2 ZnF (Folded),True,0.0418,0.9903,99.55,0.0,in ETM4; dbSNP:rs186547381
+507,G507D,ALS6,C-term PY-NLS,False,0.1688,0.961,98.17,1.36,in ALS6; dbSNP:rs267606831
+514,R514G,ALS6,C-term PY-NLS,False,0.0848,0.9804,99.08,1.81,in ALS6; dbSNP:rs1555509609
+514,R514S,ALS6,C-term PY-NLS,False,0.0848,0.9804,99.08,1.81,in ALS6; dbSNP:rs1555509681
+515,G515C,ALS6,C-term PY-NLS,False,0.3085,0.9286,96.21,4.52,in ALS6; dbSNP:rs369757630
+517,H517Q,Other / benign / VUS,C-term PY-NLS,False,0.5687,0.8684,91.9,4.98,does not affect protein nuclear localization; dbSNP:rs121909667
+518,R518K,ALS6,C-term PY-NLS,False,0.1515,0.9649,98.1,4.98,in ALS6; dbSNP:rs121909669
+521,R521C,ALS6,C-term PY-NLS,False,0.2203,0.949,97.58,6.33,in ALS6; results in aberrant trafficking and cytoplasmic retention of the protein; dbSNP:rs121909668
+521,R521G,ALS6,C-term PY-NLS,False,0.2203,0.949,97.58,6.33,in ALS6; results in aberrant trafficking and cytoplasmic retention of the protein; dbSNP:rs121909668
+521,R521H,ALS6,C-term PY-NLS,False,0.2203,0.949,97.58,6.33,in ALS6; results in aberrant trafficking and cytoplasmic retention of the protein; dbSNP:rs121909671
+522,R522G,ALS6,C-term PY-NLS,False,0.1226,0.9716,98.55,6.33,in ALS6; dbSNP:rs1555509693
+524,R524S,ALS6,C-term PY-NLS,False,0.3044,0.9296,96.67,4.98,in ALS6; dbSNP:rs886041389
+524,R524T,ALS6,C-term PY-NLS,False,0.3044,0.9296,96.67,4.98,in ALS6; dbSNP:rs544088874
+525,P525L,ALS6,C-term PY-NLS,False,0.0436,0.9899,99.52,4.98,in ALS6; dbSNP:rs886041390
+526,Y526YY,ALS6,C-term PY-NLS,False,0.2708,0.9373,97.01,9.05,in ALS6; uncertain significance

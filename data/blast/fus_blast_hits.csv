@@ -1,0 +1,222 @@
+accession,species,taxid,clade,length_aa,evalue,bitscore,query_coverage_pct,percent_identity
+P35637,Homo sapiens,9606,Mammalia,526,0.00e+00,1128.24,100.0,100.0
+A0A2R9A818,Pan paniscus,9597,Mammalia,523,0.00e+00,1100.5,100.0,98.67
+H2RA80,Pan troglodytes,9598,Mammalia,526,0.00e+00,1102.43,100.0,98.49
+G3RPN0,Gorilla gorilla gorilla,9595,Mammalia,523,0.00e+00,1090.87,100.0,98.11
+H2NQS4,Pongo abelii,9601,Mammalia,528,0.00e+00,1098.58,100.0,97.54
+A0A8C9HXT2,Piliocolobus tephrosceles,591936,Mammalia,522,0.00e+00,1081.24,100.0,97.15
+A0A2K6MN44,Rhinopithecus bieti,61621,Mammalia,522,0.00e+00,1077.39,100.0,96.77
+A0A2K5ZIM2,Mandrillus leucophaeus,9568,Mammalia,522,0.00e+00,1072.0,100.0,96.2
+G1S2J4,Nomascus leucogenys,61853,Mammalia,519,0.00e+00,1060.06,99.05,95.62
+A0A2Y9E4F0,Trichechus manatus latirostris,127582,Mammalia,522,0.00e+00,1059.28,100.0,95.45
+A0A2K5UY14,Macaca fascicularis,9541,Mammalia,529,0.00e+00,1071.61,100.0,95.13
+A0A8C2VIH0,Chinchilla lanigera,34839,Mammalia,517,0.00e+00,1045.03,100.0,95.09
+P56959,Mus musculus,10090,Mammalia,518,0.00e+00,1046.57,100.0,95.09
+A0ACF8IEC1,Pygathrix nigripes,310352,Mammalia,532,0.00e+00,1073.54,100.0,94.97
+A0A6P5Q2T0,Mus caroli,10089,Mammalia,518,0.00e+00,1045.42,100.0,94.9
+A0A8C6HZ39,Mus spicilegus,10103,Mammalia,518,0.00e+00,1045.42,100.0,94.9
+A0A6I9LD83,Peromyscus maniculatus bairdii,230844,Mammalia,518,0.00e+00,1045.42,100.0,94.9
+A0A5F4W203,Callithrix jacchus,9483,Mammalia,562,0.00e+00,1051.58,99.24,94.89
+A0A8C6B147,Monodon monoceros,40151,Mammalia,515,0.00e+00,1045.8,100.0,94.89
+A0A384AGN6,Balaenoptera acutorostrata,9767,Mammalia,514,0.00e+00,1049.65,100.0,94.88
+A0A8D2EZ04,Theropithecus gelada,9565,Mammalia,532,0.00e+00,1066.99,100.0,94.79
+A0A6J3F0V3,Sapajus apella,9515,Mammalia,529,0.00e+00,1052.74,100.0,94.78
+A0A2K6UY94,Saimiri boliviensis boliviensis,39432,Mammalia,529,0.00e+00,1055.05,100.0,94.76
+A0A061I8T7,Cricetulus griseus,10029,Mammalia,517,0.00e+00,1042.72,100.0,94.71
+A0A8C6EMH6,Marmota marmota marmota,9994,Mammalia,519,0.00e+00,1048.11,100.0,94.71
+A0ABM0KRG6,Microtus ochrogaster,79684,Mammalia,517,0.00e+00,1042.72,100.0,94.71
+A0A8B8VA18,Balaenoptera musculus,9771,Mammalia,514,0.00e+00,1047.73,100.0,94.69
+A0A2Y9PD77,Delphinapterus leucas,9749,Mammalia,514,0.00e+00,1047.73,100.0,94.69
+A0A341BBQ1,Neophocaena asiaeorientalis asiaeorientalis,1706337,Mammalia,514,0.00e+00,1048.11,100.0,94.69
+A0A8C9CCA8,Phocoena sinus,42100,Mammalia,555,0.00e+00,1048.11,100.0,94.69
+Q5PQK2,Rattus norvegicus,10116,Mammalia,515,0.00e+00,1036.17,99.24,94.67
+A0A2K5CEH5,Aotus nancymaae,37293,Mammalia,525,0.00e+00,1047.34,100.0,94.57
+A0ACF8J9I4,Semnopithecus entellus,88029,Mammalia,528,0.00e+00,1062.75,99.24,94.57
+A0A1U7Q6P8,Mesocricetus auratus,10036,Mammalia,517,0.00e+00,1040.8,100.0,94.52
+A0A8D2DEH2,Sciurus vulgaris,55149,Mammalia,517,0.00e+00,1044.26,100.0,94.52
+A0A1S3ESZ2,Dipodomys ordii,10020,Mammalia,516,0.00e+00,1046.19,100.0,94.51
+A0A2Y9ER29,Physeter macrocephalus,9755,Mammalia,514,0.00e+00,1045.42,100.0,94.5
+A0A096NHY1,Papio anubis,9555,Mammalia,533,0.00e+00,1070.07,100.0,94.42
+A0A0D9R082,Chlorocebus sabaeus,60711,Mammalia,532,0.00e+00,1068.53,100.0,94.41
+A0ACF8PAT9,Nasalis larvatus,43780,Mammalia,536,0.00e+00,1063.52,99.24,94.39
+A0AA41MV82,Sciurus carolinensis,30640,Mammalia,525,0.00e+00,1017.68,97.72,94.39
+A0A2Y9LF04,Enhydra lutris kenyoni,391180,Mammalia,516,0.00e+00,1043.88,100.0,94.32
+A0A9V1EYW7,Panthera pardus,9691,Mammalia,517,0.00e+00,1045.8,100.0,94.32
+A0A2K6B648,Macaca nemestrina,9545,Mammalia,535,0.00e+00,1070.84,100.0,94.26
+A0A8C9PUZ8,Spermophilus dauricus,99837,Mammalia,511,0.00e+00,1034.25,99.05,94.26
+F7D056,Macaca mulatta,9544,Mammalia,534,0.00e+00,1068.91,100.0,94.25
+A0A2K5M862,Cercocebus atys,9531,Mammalia,533,0.00e+00,1067.76,100.0,94.24
+A0A2K5PLP9,Cebus imitator,2715852,Mammalia,524,0.00e+00,1038.48,99.81,94.18
+A0A8D2IDM6,Urocitellus parryii,9999,Mammalia,518,0.00e+00,1038.1,100.0,94.15
+A0ABM0I3H5,Ceratotherium simum simum,73337,Mammalia,518,0.00e+00,1039.64,100.0,94.14
+A0A3Q7MS49,Callorhinus ursinus,34884,Mammalia,517,0.00e+00,1045.8,100.0,94.13
+A0A8U0NBI9,Mustela putorius furo,9669,Mammalia,516,0.00e+00,1042.72,100.0,94.13
+A0A811Z504,Nyctereutes procyonoides,34880,Mammalia,517,0.00e+00,1047.73,100.0,94.13
+A0ABM5A411,Vulpes vulpes,9627,Mammalia,517,0.00e+00,1047.73,100.0,94.13
+A0A6J2EHR0,Zalophus californianus,9704,Mammalia,517,0.00e+00,1045.8,100.0,94.13
+A0A340WTA8,Lipotes vexillifer,118797,Mammalia,513,0.00e+00,1041.57,100.0,94.12
+A0A6J0XKD1,Odocoileus virginianus,9874,Mammalia,514,0.00e+00,1041.95,100.0,94.12
+A0A8I3NWH7,Canis lupus familiaris,9615,Mammalia,525,0.00e+00,1040.41,99.24,94.08
+A0ACF6GWD2,Sigmodon hispidus,42415,Mammalia,524,0.00e+00,1041.95,100.0,94.02
+A0A484GSQ7,Sousa chinensis,103600,Mammalia,504,0.00e+00,1016.53,97.72,93.99
+A0A3Q0E1A4,Carlito syrichta,1868482,Mammalia,516,0.00e+00,1032.32,100.0,93.95
+A0A667I2I9,Lynx canadensis,61383,Mammalia,517,0.00e+00,1038.48,100.0,93.95
+A0A8C6S0D9,Nannospalax galili,1026970,Mammalia,515,0.00e+00,1031.17,100.0,93.95
+A0A7J8EZ14,Rousettus aegyptiacus,9407,Mammalia,518,0.00e+00,1036.17,100.0,93.95
+A0A6J1YQM6,Acinonyx jubatus,32536,Mammalia,516,0.00e+00,1040.02,100.0,93.94
+A0A8C3W156,Catagonus wagneri,51154,Mammalia,518,0.00e+00,1042.34,100.0,93.94
+A0ABI7YYH2,Felis catus,9685,Mammalia,516,0.00e+00,1041.18,100.0,93.94
+A0A2U3XEN4,Leptonychotes weddellii,9713,Mammalia,517,0.00e+00,1045.8,100.0,93.94
+A0A485NTN4,Lynx pardinus,191816,Mammalia,516,0.00e+00,1041.95,100.0,93.94
+A0A2Y9HWU4,Neomonachus schauinslandi,29088,Mammalia,517,0.00e+00,1045.8,100.0,93.94
+A0A6P3H992,Bison bison bison,43346,Mammalia,513,0.00e+00,1040.02,100.0,93.93
+A0A452DQG8,Capra hircus,9925,Mammalia,514,0.00e+00,1039.64,100.0,93.93
+A0AAD4TPC3,Ovis ammon polii,230172,Mammalia,515,0.00e+00,1045.03,100.0,93.93
+A0ACB9U6Z9,Ovis ammon polii x Ovis aries,2918886,Mammalia,515,0.00e+00,1045.03,100.0,93.93
+A0ABN8ZGN0,Rangifer tarandus platyrhynchus,3082113,Mammalia,514,0.00e+00,1038.87,100.0,93.93
+A0A6J3Q4L8,Tursiops truncatus,9739,Mammalia,513,0.00e+00,1038.1,100.0,93.93
+A0A8J6A3G9,Galemys pyrenaicus,202257,Mammalia,507,0.00e+00,1022.69,99.05,93.88
+A0A5N3VCB8,Muntiacus muntjak,9888,Mammalia,518,0.00e+00,1027.31,99.05,93.88
+A0A8C6CI08,Moschus moschiferus,68415,Mammalia,502,0.00e+00,1014.22,97.72,93.79
+A0ABD2DHV6,Daubentonia madagascariensis,31869,Mammalia,518,0.00e+00,1032.32,99.81,93.77
+A0A8C5NXC8,Jaculus jaculus,51337,Mammalia,515,0.00e+00,1025.77,100.0,93.77
+A0A6P3EP53,Octodon degus,10160,Mammalia,516,0.00e+00,1035.02,100.0,93.77
+A0ABM4K772,Equus przewalskii,9798,Mammalia,520,0.00e+00,1043.11,100.0,93.76
+A0A8B7GB24,Microcebus murinus,30608,Mammalia,513,0.00e+00,1028.85,100.0,93.75
+A0A6P6HKQ4,Puma concolor,9696,Mammalia,516,0.00e+00,1038.87,100.0,93.75
+A0ABQ9UXV8,Saguinus oedipus,9490,Mammalia,518,0.00e+00,1034.63,100.0,93.75
+K7GSY7,Sus scrofa,9823,Mammalia,518,0.00e+00,1038.48,100.0,93.75
+F6WGL5,Monodelphis domestica,13616,Mammalia,528,0.00e+00,1035.79,100.0,93.61
+A0AC58LG85,Castor canadensis,51338,Mammalia,515,0.00e+00,1030.01,100.0,93.56
+A0A384BLV8,Ursus maritimus,29073,Mammalia,516,0.00e+00,1036.94,100.0,93.56
+A0A5J5MXR7,Muntiacus reevesi,9886,Mammalia,517,0.00e+00,1026.54,99.05,93.49
+A0A9L0JAG9,Equus asinus,9793,Mammalia,519,0.00e+00,1030.39,100.0,93.4
+G1TV19,Oryctolagus cuniculus,9986,Mammalia,517,0.00e+00,1032.32,100.0,93.38
+A0A6P3R7Z1,Pteropus vampyrus,132908,Mammalia,518,0.00e+00,1028.85,100.0,93.38
+A0A8C0AIK9,Bos grunniens,30521,Mammalia,514,0.00e+00,1031.17,100.0,93.37
+A0A8C7C698,Neogale vison,452646,Mammalia,514,0.00e+00,1023.08,99.81,93.37
+A0A8C9D8X5,Panthera leo,9689,Mammalia,514,0.00e+00,1023.85,99.81,93.37
+A0A6P5DYE0,Bos indicus,9915,Mammalia,513,0.00e+00,1033.86,100.0,93.36
+A0A4W2BQY5,Bos indicus x Bos taurus,30522,Mammalia,512,0.00e+00,1029.24,100.0,93.36
+Q28009,Bos taurus,9913,Mammalia,513,0.00e+00,1033.86,100.0,93.36
+A0A9W3FD82,Camelus bactrianus,9837,Mammalia,514,0.00e+00,1036.17,100.0,93.36
+A0A8B8RG88,Camelus ferus,419612,Mammalia,514,0.00e+00,1036.17,100.0,93.36
+G1P397,Myotis lucifugus,59463,Mammalia,509,0.00e+00,1022.31,99.24,93.31
+A0ABM0SI50,Galeopterus variegatus,482537,Mammalia,517,0.00e+00,1030.01,100.0,93.19
+A0A7J7XYV7,Myotis myotis,51298,Mammalia,514,0.00e+00,1029.24,100.0,93.18
+A0A8C9M6F5,Panthera tigris altaica,74533,Mammalia,516,0.00e+00,1027.31,100.0,93.18
+A0A6I9I491,Vicugna pacos,30538,Mammalia,514,0.00e+00,1035.79,100.0,93.17
+A0AAX6PPB3,Heterocephalus glaber,10181,Mammalia,516,0.00e+00,1027.31,100.0,93.02
+A0A1S3A6C6,Erinaceus europaeus,9365,Mammalia,514,0.00e+00,1026.16,100.0,92.99
+A0A6J2L5F0,Phyllostomus discolor,89673,Mammalia,516,0.00e+00,1030.39,100.0,92.99
+A0ABP0A6T7,Pipistrellus nathusii,59473,Mammalia,514,0.00e+00,1028.85,100.0,92.99
+A0A7J8IZ27,Molossus molossus,27622,Mammalia,514,0.00e+00,1029.62,100.0,92.98
+A0A7J7S655,Pipistrellus kuhlii,59472,Mammalia,513,0.00e+00,1028.85,100.0,92.79
+A0A8C0L0H4,Canis lupus dingo,286419,Mammalia,509,0.00e+00,1021.92,100.0,92.61
+A0A673UNT0,Suricata suricatta,37032,Mammalia,510,0.00e+00,1012.29,99.81,92.61
+A0A2K5K1V9,Colobus angolensis palliatus,336983,Mammalia,529,0.00e+00,1021.54,100.0,92.52
+A0A9B0U0C3,Chrysochloris asiatica,185453,Mammalia,515,0.00e+00,1019.22,100.0,92.45
+A0AA40I7J3,Cnephaeus nilssonii,3371016,Mammalia,582,0.00e+00,889.03,87.64,92.44
+G3WEM9,Sarcophilus harrisii,9305,Mammalia,522,0.00e+00,1021.92,100.0,92.25
+A0A3Q2HE43,Equus caballus,9796,Mammalia,508,0.00e+00,1009.59,100.0,92.06
+A0A452QX30,Ursus americanus,9643,Mammalia,508,0.00e+00,1011.13,100.0,92.05
+A0A8C8Z3G5,Prolemur simus,1328070,Mammalia,508,0.00e+00,1003.43,99.81,91.86
+A0A8B7Q635,Hipposideros armiger,186990,Mammalia,517,0.00e+00,1022.31,100.0,91.84
+A0A091EL78,Fukomys damarensis,885580,Mammalia,603,0.00e+00,979.16,97.53,91.67
+A0A2U3VQ59,Odobenus rosmarus divergens,9708,Mammalia,509,0.00e+00,1008.82,100.0,91.67
+A0ACI6QV45,Ovis aries,9940,Mammalia,503,0.00e+00,1009.98,100.0,91.65
+A0A4X2LQ20,Vombatus ursinus,29139,Mammalia,530,0.00e+00,1025.0,100.0,91.39
+A0A671G1N5,Rhinolophus ferrumequinum,59479,Mammalia,511,0.00e+00,998.42,100.0,90.55
+L5KHE7,Pteropus alecto,9402,Mammalia,496,0.00e+00,962.99,97.72,90.52
+G3SNY8,Loxodonta africana,9785,Mammalia,518,0.00e+00,984.56,99.24,90.48
+F7BAJ3,Ornithorhynchus anatinus,9258,Mammalia,521,0.00e+00,1005.74,100.0,90.4
+G1LKT4,Ailuropoda melanoleuca,9646,Mammalia,498,0.00e+00,975.7,100.0,89.98
+A0A2K6PBV8,Rhinopithecus roxellana,61622,Mammalia,523,0.00e+00,967.61,98.67,88.91
+A0A286XTI8,Cavia porcellus,10141,Mammalia,490,0.00e+00,967.99,100.0,88.47
+I3M700,Ictidomys tridecemlineatus,43179,Mammalia,466,0.00e+00,897.12,97.53,86.21
+A0A212CZE3,Cervus elaphus hippelaphus,46360,Mammalia,510,0.00e+00,886.72,97.72,83.88
+A0AA97K9E5,Eublepharis macularius,481883,Reptilia,521,0.00e+00,880.17,100.0,82.14
+H9GC18,Anolis carolinensis,28377,Reptilia,524,0.00e+00,881.32,100.0,81.8
+A0A6J0UQI0,Pogona vitticeps,103695,Reptilia,521,0.00e+00,873.23,100.0,81.77
+A0AC54ZDG8,Orycteropus afer afer,1230840,Mammalia,466,0.00e+00,870.15,100.0,81.63
+A0AA35PJA2,Podarcis lilfordi,74358,Reptilia,525,0.00e+00,875.16,100.0,81.54
+A0A9F2R5Z7,Python bivittatus,176946,Reptilia,524,0.00e+00,871.31,100.0,81.32
+A0ABM1KWN8,Gekko japonicus,146911,Reptilia,533,0.00e+00,876.32,99.81,81.14
+A0A8D2LQY8,Varanus komodoensis,61221,Reptilia,524,0.00e+00,875.16,100.0,80.95
+A0ACB8F8R1,Sphaerodactylus townsendi,933632,Reptilia,499,0.00e+00,816.61,94.11,80.39
+A0A9Q1AVS0,Phrynocephalus forsythii,171643,Reptilia,589,0.00e+00,834.71,97.72,80.34
+A0A8C7E4K5,Naja naja,35670,Reptilia,523,0.00e+00,847.81,100.0,79.85
+A0A8C5RZA8,Laticauda laticaudata,8630,Reptilia,523,0.00e+00,846.65,100.0,79.67
+A0ACE3AXK6,Lepidochelys kempii,8472,Reptilia,519,0.00e+00,861.68,100.0,79.27
+A0ACE2WRD1,Lepidochelys olivacea,27788,Reptilia,519,0.00e+00,861.68,100.0,79.27
+A0A6P9BWI4,Pantherophis guttatus,94885,Reptilia,525,0.00e+00,846.27,100.0,79.2
+A0A8C8SDC9,Pelusios castaneus,367368,Reptilia,512,0.00e+00,846.27,100.0,78.74
+A0A1U8DYJ9,Alligator sinensis,38654,Reptilia,517,0.00e+00,807.36,97.72,78.72
+A0A9D3X088,Mauremys mutica,74926,Reptilia,519,0.00e+00,856.28,100.0,78.72
+A0A8C3SU45,Chelydra serpentina,8475,Reptilia,518,0.00e+00,849.35,100.0,78.68
+A0A452I6Q3,Gopherus agassizii,38772,Reptilia,587,0.00e+00,849.74,100.0,78.45
+A0A8C4WE95,Gopherus evgoodei,1825980,Reptilia,517,0.00e+00,849.74,100.0,78.45
+A0A8C3FPI7,Chrysemys picta bellii,8478,Reptilia,526,0.00e+00,818.15,97.72,77.97
+A0ABQ7T9S0,Phrynosoma platyrhinos,52577,Reptilia,513,0.00e+00,791.19,99.24,76.12
+A0A8D0GEL7,Sphenodon punctatus,8508,Reptilia,552,0.00e+00,833.94,100.0,74.69
+A0A8C0GT77,Chelonoidis abingdonii,106734,Reptilia,488,0.00e+00,755.36,96.96,74.19
+A0A672UUT2,Strigops habroptila,2489341,Aves,484,0.00e+00,733.41,96.96,73.45
+A0A8D0FPL1,Strix occidentalis caurina,311401,Aves,541,0.00e+00,677.94,92.97,73.37
+A0A674IX49,Terrapene triunguis,2587831,Reptilia,456,0.00e+00,699.12,92.4,73.29
+A0A2K6G321,Propithecus coquereli,379532,Mammalia,445,0.00e+00,667.54,87.07,73.26
+A0A6P7YN90,Microcaecilia unicolor,1415580,Amphibia,537,0.00e+00,781.17,100.0,73.04
+A0A8J1IRS0,Xenopus tropicalis,8364,Amphibia,540,0.00e+00,773.47,100.0,72.65
+A0A6P8QPE0,Geotrypetes seraphini,260995,Amphibia,572,0.00e+00,762.68,100.0,72.23
+A0A6J1VHA5,Notechis scutatus,8663,Reptilia,511,0.00e+00,742.65,100.0,72.23
+A0A669QSY5,Phasianus colchicus,9054,Aves,459,0.00e+00,678.71,93.92,71.89
+A0A8B9CHY3,Anser brachyrhynchus,132585,Aves,527,0.00e+00,674.09,93.73,71.57
+H3A671,Latimeria chalumnae,7897,Sarcopterygii,532,0.00e+00,749.58,100.0,70.72
+A0A8J0U6I8,Xenopus laevis,8355,Amphibia,541,0.00e+00,741.5,100.0,70.51
+A0AAN7M926,Mycteria americana,33587,Aves,523,0.00e+00,688.72,99.05,70.49
+A0AAV7PJ27,Pleurodeles waltl,8319,Amphibia,619,0.00e+00,720.31,100.0,69.74
+A0A8C5QF13,Leptobrachium leishanense,445787,Amphibia,587,0.00e+00,708.75,99.24,69.72
+A0A8C4TNN1,Erpetoichthys calabaricus,27687,Actinopterygii,514,0.00e+00,722.24,100.0,69.4
+A0AAV2ZZB9,Pyxicephalus adspersus,30357,Amphibia,538,0.00e+00,722.24,100.0,69.35
+A0A8T2IIG2,Hymenochirus boettgeri,247094,Amphibia,546,0.00e+00,740.73,100.0,68.79
+A0AAD1WJ62,Pelobates cultripes,61616,Amphibia,553,0.00e+00,748.43,100.0,68.5
+A0A9D3PL89,Megalops atlanticus,7932,Actinopterygii,513,0.00e+00,705.29,100.0,68.12
+A0A8J6EF65,Eleutherodactylus coqui,57060,Amphibia,548,0.00e+00,709.14,100.0,66.67
+A0A6J2WZK6,Chanos chanos,29144,Actinopterygii,539,0.00e+00,703.75,100.0,65.78
+A0A9Q1EY95,Synaphobranchus kaupii,118154,Actinopterygii,525,0.00e+00,666.0,100.0,64.31
+A0ABR3NNE1,Cirrhinus molitorella,172907,Actinopterygii,533,0.00e+00,664.07,100.0,63.91
+A0A3B3QXV9,Paramormyrops kingsleyae,1676925,Actinopterygii,575,0.00e+00,652.13,98.86,63.69
+A0A673NKQ2,Sinocyclocheilus rhinocerous,307959,Actinopterygii,530,0.00e+00,656.37,100.0,63.19
+A0A672TBX5,Sinocyclocheilus grahami,75366,Actinopterygii,529,0.00e+00,663.3,100.0,63.17
+A0A3B4E8M4,Pygocentrus nattereri,42514,Actinopterygii,533,0.00e+00,661.37,100.0,63.12
+A0A8T3CLJ7,Albula goreensis,1534307,Actinopterygii,521,0.00e+00,630.56,97.34,62.7
+A0A9J8CNY6,Cyprinus carpio carpio,630221,Actinopterygii,540,0.00e+00,652.9,100.0,62.65
+W5KQF2,Astyanax mexicanus,7994,Actinopterygii,557,0.00e+00,670.62,100.0,62.59
+A0A6P6JWJ9,Carassius auratus,7957,Actinopterygii,532,0.00e+00,653.67,100.0,62.5
+A0A3P8Z6T5,Esox lucius,8010,Actinopterygii,558,0.00e+00,620.93,100.0,62.37
+W5LVA3,Lepisosteus oculatus,7918,Actinopterygii,530,0.00e+00,623.62,100.0,62.3
+A0AAW2AW56,Culter alburnus,194366,Actinopterygii,547,0.00e+00,663.3,100.0,62.28
+A0A7J6DA20,Onychostoma macrolepis,369639,Actinopterygii,550,0.00e+00,666.77,100.0,62.26
+A0ACH2IIE3,Leuciscus waleckii,155063,Actinopterygii,544,0.00e+00,661.37,100.0,62.06
+F1R0M4,Danio rerio,7955,Actinopterygii,541,0.00e+00,657.14,100.0,61.98
+A0ABD0X700,Umbra pygmaea,75934,Actinopterygii,604,0.00e+00,617.46,100.0,61.9
+A0A3P8SA41,Amphiprion percula,161767,Actinopterygii,545,0.00e+00,630.17,100.0,61.69
+A0A401PQ00,Scyliorhinus torazame,75743,Chondrichthyes,529,0.00e+00,622.08,100.0,61.58
+A0A667YIA4,Myripristis murdjan,586833,Actinopterygii,465,0.00e+00,547.35,86.12,61.49
+A0A4W6DFI7,Lates calcarifer,8187,Actinopterygii,547,0.00e+00,642.11,100.0,61.31
+A0A9Y4KH22,Stegastes partitus,144197,Actinopterygii,551,0.00e+00,638.65,100.0,61.02
+A0A4W5P460,Hucho hucho,62062,Actinopterygii,537,0.00e+00,607.83,100.0,60.95
+A0A3Q1JBK0,Anabas testudineus,64144,Actinopterygii,538,0.00e+00,624.78,100.0,60.91
+A0A3Q3MLN5,Mastacembelus armatus,205130,Actinopterygii,540,0.00e+00,633.64,100.0,60.91
+A0AAN8QU60,Coregonus suidteri,861788,Actinopterygii,612,0.00e+00,601.28,100.0,60.87
+A0AAD3M705,Lates japonicus,270547,Actinopterygii,544,0.00e+00,636.34,100.0,60.83
+A0A6P7N311,Betta splendens,158456,Actinopterygii,533,0.00e+00,622.08,100.0,60.77
+A0A6A5EZJ7,Perca fluviatilis,8168,Actinopterygii,524,0.00e+00,601.67,95.44,60.76
+A0A3Q1B6C3,Amphiprion ocellaris,80972,Actinopterygii,554,0.00e+00,624.78,100.0,60.73
+A0AAN9DJ56,Phoxinus phoxinus,58324,Actinopterygii,551,0.00e+00,643.65,100.0,60.62
+A0A8U0Q1P5,Salvelinus namaycush,8040,Actinopterygii,552,0.00e+00,612.07,100.0,60.38
+A0A3B4UPE4,Seriola dumerili,41447,Actinopterygii,541,0.00e+00,622.47,100.0,60.31
+A0A4W4FUN3,Electrophorus electricus,8005,Actinopterygii,559,0.00e+00,661.37,100.0,60.3
+A0A9W7TWQ3,Triplophysa rosa,992332,Actinopterygii,543,0.00e+00,629.79,100.0,60.28
+A0ACC2FFJ8,Dallia pectoralis,75939,Actinopterygii,568,0.00e+00,603.59,100.0,60.1
+A0ACD3R6F2,Larimichthys crocea,215358,Actinopterygii,613,0.00e+00,590.11,95.82,60.04
+A0A671KI30,Sinocyclocheilus anshuiensis,1608454,Actinopterygii,487,0.00e+00,561.99,96.96,60.0

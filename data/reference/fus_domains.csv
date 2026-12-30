@@ -1,0 +1,18 @@
+feature_type,start,end,length_aa,description
+Domain,285,371,87,RRM
+Zinc finger,422,453,32,RanBP2-type
+Region,1,286,286,Disordered
+Region,375,424,50,Disordered
+Region,444,526,83,Disordered
+Compositional bias,1,14,14,Polar residues
+Compositional bias,17,75,59,Low complexity
+Compositional bias,83,164,82,Low complexity
+Compositional bias,165,177,13,Gly residues
+Compositional bias,186,209,24,Gly residues
+Compositional bias,217,232,16,Gly residues
+Compositional bias,244,259,16,Gly residues
+Compositional bias,377,421,45,Gly residues
+Compositional bias,454,468,15,Gly residues
+Compositional bias,469,493,25,Basic and acidic residues
+Compositional bias,494,508,15,Gly residues
+Compositional bias,511,526,16,Basic and acidic residues

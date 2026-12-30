@@ -1,0 +1,32 @@
+{
+  "uniprot_accession": "P35637",
+  "uniprot_id": "FUS_HUMAN",
+  "sequence_length_aa": 526,
+  "fasta_path": "data\\reference\\human_fus_P35637.fasta",
+  "domains_count": 17,
+  "variants_count": 23,
+  "alphafold": {
+    "entry_id": "AF-P35637-F1",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P35637-F1-model_v6.pdb",
+    "global_plddt": 53.59,
+    "local_path": "data\\structures\\AF-P35637-F1.pdb"
+  },
+  "rcsb_pdb": [
+    {
+      "pdb_id": "6GBM",
+      "method": "SOLUTION NMR",
+      "resolution_A": null,
+      "title": "Solution structure of FUS-RRM bound to stem-loop RNA",
+      "local_path": "data\\structures\\6GBM.pdb"
+    },
+    {
+      "pdb_id": "4FDD",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": [
+        2.3
+      ],
+      "title": "Crystal structure of KAP beta2-PY-NLS",
+      "local_path": "data\\structures\\4FDD.pdb"
+    }
+  ]
+}

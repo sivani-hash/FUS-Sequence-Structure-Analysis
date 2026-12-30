@@ -1,0 +1,10 @@
+# Local binaries & multi-MB raw BLAST DB files
+tools/
+data/blast/metazoa_pf00641_refprot.fasta*
+data/blast/metazoa_pf00641_db.*
+data/blast/fus_blast_raw.xml
+
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
